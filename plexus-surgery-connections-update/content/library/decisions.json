@@ -1,0 +1,21 @@
+{
+  "about": "Your decisions. pairs: key is the two ids joined by \" | \" (sorted); value \"distinct\" (different relationships, both stay) or \"same\" (one relationship). boards: key is a starter board id; value \"cleared:<signature>\" after an ambiguity review (lapses if any member changes), or \"rebuild\" to release a blocked board and form a new one.",
+  "pairs": {
+    "DV3-001 | GI-066": "same",
+    "DERM-005 | DV3-003": "same",
+    "DERM-033 | DV3-005": "same",
+    "DV3-006 | PLX-BCH-031": "same",
+    "CARD-017 | DV3-006": "same",
+    "DV3-010 | ENDO-020": "same",
+    "DV3-013 | ENDO-029": "same",
+    "DV3-015 | GI-040": "same",
+    "DV3-016 | GI-044": "same",
+    "DV3-021 | GI-057": "same",
+    "DV3-023 | NEU-002": "same",
+    "DV3-026 | NEU-038": "same",
+    "DV3-037 | PULM-020": "same",
+    "CARD-034 | DV3-038": "same",
+    "DV3-043 | REPRO-024": "same"
+  },
+  "boards": {}
+}

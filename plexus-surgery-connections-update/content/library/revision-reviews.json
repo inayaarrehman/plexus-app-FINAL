@@ -1,0 +1,362 @@
+{
+  "about": "Per-row determinations for conditionally eligible labels. endorsedFinalRow true and outstanding null makes the row eligible. contentHash ties the determination to the exact row; if the row changes, it is held again.",
+  "rows": {
+    "PLX-BCH-009": {
+      "endorsedFinalRow": true,
+      "outstanding": "The corrected tile (Tetanus toxin, replacing Clostridium tetani) is supported only by the outside citation in Notes (Yen and Thwaites, Lancet 2019). The row still cites Bootcamp Cell Biology > Cytoskeleton p. 8, and Notes say that source names the organism. Confirm the correction and add the supporting reference to the Source field, or record that the mismatch is accepted.",
+      "evidence": "Notes: \"REVISED: Tile 1 Clostridium tetani replaced with Tetanus toxin and title changed from Pathogens to Agents ... Original source names the organism.\"",
+      "contentHash": "318512107276d90f2faa2557cb25f9770a7a6329d9b17475c21c4855232c0f33",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "PLX-BCH-011": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"REVISED: Tile 4 narrowed from Superoxide dismutase to Cu/Zn superoxide dismutase (SOD1) - copper is the catalytic metal of SOD1/SOD3, whereas mitochondrial SOD2 is Mn-dependent (Lutsenko et al., Physiol Rev 2025).\" The narrowing stays within the cited source; the remaining note is a board placement instruction (no Mn-SOD tile on the same board), which the board checks apply.",
+      "contentHash": "b109985cff7072a67a13006e29404ba5c1d8b10845f14a06f737fc25ab83e085",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "PLX-BCH-023": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"REVISED: Tile 3 Normal urinalysis replaced with Normal/near-normal urinary glycosaminoglycans - the actual discriminator from MPS ... (Cusmano-Ozog et al., CAP/ACMG, Genet Med Open 2024).\" The explanation matches the corrected tile; the remaining note names a competing category (Hurler syndrome) for board review.",
+      "contentHash": "0bbade0ae1b12803fcc2edf29e09a6a8f7e32fc7e79a1bdedcbd97fa2b94f99b",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "CARD-037": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"All four are verified MI complications (Damluji, Mechanical Complications of AMI, Circulation 2021; Murphy & Goldberg, Am J Med 2022). REVISION: explanation reworded to state distinct timelines and remove any implication of a shared onset day.\" Tiles and title unchanged from the source; only the explanation was reworded, and the remaining note explains why a competing category is weaker.",
+      "contentHash": "cd6c34e9c611324c6c97da4d26eaf6e8b2cb012caaafe75b2bdee4d21a6f862b",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "DERM-034": {
+      "endorsedFinalRow": true,
+      "outstanding": "Tile 4 was changed by the review from the source's \"Thermoregulatory smooth muscle\" to \"Cold hypersensitivity\", a new clinical feature supported by outside references in Notes (Lee et al, J Hand Surg Eur Vol 2009; Chen et al, JAMA Otolaryngol 2017). The row still cites Bootcamp Vascular Tumors > Glomus Tumor p. 110 only. Confirm the new tile and add the supporting reference to Source, or record that this is accepted (same question as PLX-BCH-009).",
+      "evidence": "Notes: \"REVISED: original tiles 3 and 4 (Glomus body origin; Thermoregulatory smooth muscle) are two statements of the same concept ... Replaced Thermoregulatory smooth muscle with Cold hypersensitivity (classic clinical triad feature) ... explanation updated accordingly.\"",
+      "contentHash": "0b0fdef17c8d429eccd6165c6a9f8b9148b89779fc736459f39a3746309097d9",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "ENDO-037": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"REVISED: original title (...linked to type 1 diabetes) made type 1 diabetes a tile in a category defined by itself (circular). Retitled to an autoimmune-cluster framing in which all four are members.\" The four tiles are unchanged from the source (pp. 63, 44); only the title and explanation were reframed to remove a circular category, with caveats stated (celiac is associated, not defining). Nothing left unresolved.",
+      "contentHash": "3fe5edfd18c8aa7ff8fb108aceb1f12963a987aa08e80f77d69c15b25faefebf",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "GI-011": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"GIP\" with \"Cholecystokinin\" (GIP inhibits acid only at supraphysiologic doses). Support for the new tile comes from outside references in Notes (Schubert & Rehfeld, Compr Physiol 2019; Chung et al, Gastroenterology 1994), not from the cited Bootcamp pages (pp. 36, 38-39). Confirm the new tile and add the supporting reference to Source, or record that this is accepted.",
+      "evidence": "Notes: \"REVISED: GIP replaced by cholecystokinin. GIP acid inhibition is a pharmacologic artifact ...\"",
+      "contentHash": "656f24a0743e94345f8bf73f383d565b85fa289e81766d0cf17fb8f70beb74ad",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "GI-012": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"GIP\" with \"Peptide YY\" (controlled human studies show GIP does not slow gastric emptying). Support for the new tile comes from outside references in Notes (Meier et al 2004; Goyal et al 2019), not from the cited Bootcamp page (p. 38). Confirm the new tile and add the supporting reference to Source, or record that this is accepted.",
+      "evidence": "Notes: \"REVISED: GIP replaced by peptide YY (PYY), a prototypical ileal-brake hormone.\"",
+      "contentHash": "9f90879bc6b28704f0ba50f958b7885209ba05a3dde11d3e71ceca95c089e099",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "GI-050": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Whipple disease\" with \"Chronic pancreatitis\". The Source Section now also lists Pancreas / Chronic Pancreatitis p. 127, but the oxalate-stone link is supported by outside references in Notes (Coe et al, NEJM 1992; Ermer et al 2023). Notes also rate the SIBO tile as only \"moderately supported\". Confirm the new tile (and SIBO) and add the supporting reference to Source, or record that this is accepted.",
+      "evidence": "Notes: \"REVISED: Whipple disease replaced by chronic pancreatitis (a classic, well-documented cause). Crohn and celiac are strongly supported; SIBO is moderately supported ...\"",
+      "contentHash": "690344a66f5b7c39e8d937ce7c6c41659471481cb64bb64befa2d6f351877154",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "PLEXUS-GEN-008": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"Correction: Tile 4 Corneal ulcers revised to Corneal scarring/opacity ... Original source supports photosensitivity, premalignant lesions, skin cancer, and corneal involvement.\" The change makes an existing source tile (corneal involvement) more precise rather than introducing new content; nothing left unresolved.",
+      "contentHash": "10fe78f476b738d04da3defd7964eda61b4288b8434b24276ad3d7bbafb38624",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "PLEXUS-GEN-012": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"Correction: Red skin rash revised to the specific photosensitive facial butterfly telangiectatic erythema (hallmark of Bloom), and the cancer tile broadened to multiple early-onset cancers ... Precise rash wording resolves the prior HOLD.\" Both changes make the source's existing tiles (rash, cancer risk) more precise; the review states its hold is resolved, and the remaining note is a board-placement caution.",
+      "contentHash": "02a306bc58069a476da34ae61aa25c92bf79128c3954709a694592279b648a16",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "PLX-HEM-015": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"High transferrin\" (a near-duplicate of \"High TIBC\") with \"Low transferrin saturation\". The new tile is supported by outside references in Notes (Auerbach & DeLoughery, JAMA 2025; Rohr et al 2023), not by the cited Bootcamp page (p. 18). Low risk (TSAT is serum iron / TIBC), but confirm the new tile and add the reference to Source, or record that this is accepted (same question as DERM-034).",
+      "evidence": "Notes: \"CORRECTION: original tiles paired High transferrin and High TIBC ... Replaced High transferrin with Low transferrin saturation ...\"",
+      "contentHash": "d811fdea1114b20073a82df6f4947ccc2f93bf19b66b52258a3f62a99d91f157",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "PLX-HEM-031": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Histamine\" with \"ATP\", stating histamine is not a canonical platelet dense-granule constituent. This contradicts the cited Bootcamp page (p. 47) and is supported only by outside references in Notes (Holinstat 2017; Yao & Kahr 2025). Confirm the correction and add the reference to Source, or record that this is accepted (same question as PLX-BCH-009).",
+      "evidence": "Notes: \"CORRECTION: replaced Histamine with ATP. Authoritative sources list dense/delta-granule contents as ADP, ATP, serotonin (5-HT), calcium ...\"",
+      "contentHash": "87c6834cdf41ba8bec692627ac12281c027dad749c17d3d0c9290fecef8ac7d7",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "PLX-HEM-042": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Tiles unchanged from the source; the review clarified the title to caseating/necrotizing and lowered the ambiguity score after verification. Remaining notes are a host qualifier for cryptococcosis and a board caution (blastomycosis as an alternate member).",
+      "contentHash": "3bd2683bfd68a2142069e8eef9c472d98e847b08625f4a2a516e880fb9b18161",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "PLX-HEM-046": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Only the Discipline field changed (Pathology to Pharmacology); tiles, title and explanation are as in the source and verified.",
+      "contentHash": "020a4af3ee0ba17bba758eb76f040c60b11335566f86f80373b3dd49ab0d2f00",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "PLX-HEM-053": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Only the cytogenetic notation was corrected (t(15,17) to the standard t(15;17)); content unchanged and verified.",
+      "contentHash": "d7f50473e22bf939d32b496f5bfa6dbc9f23fe18d92f0ea8b88e89edc3a17035",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "IMM-012": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Sweat\" with \"Tears\". Notes state the Bootcamp source (p. 37) supports only breast milk, saliva and MALT, and that \"Tears\" rests on the added outside references (Woof & Mestecky, Immunol Rev 2005; Li et al 2019). Confirm the new tile and add the reference to Source, or record that this is accepted (same question as the other source-replacement holds).",
+      "evidence": "Notes: \"REVISED: original tile Sweat replaced with Tears ... Original Bootcamp source cited only for breast milk, saliva and MALT; the tears replacement is supported by the added references.\"",
+      "contentHash": "61a82676da6402060fb34a63ea89122affd4213711a91b0c3e684ecaf24df589",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "IMM-033": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"REVISED: title broadened from immune transfusion hemolysis to immune-mediated hemolysis because the four-marker pattern is not transfusion-specific.\" Tiles are as in the source (pp. 62-63); only the title scope was widened, with qualifiers stated. Nothing left unresolved.",
+      "contentHash": "7ceac8ce7da1bf1d6e20ec46b7aed2c511b385fa62bbdface74a4d797fae2a6b",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "MICRO-002": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: tiles 3-4 \"disambiguated by organism so all four are distinct toxins\". The toxins are the same ones in the cited source sections (Shigella p. 74, EHEC p. 68); only the labels were made specific. The remaining board note (the Shiga pair may feel easy) is a play-difficulty remark, not a medical concern.",
+      "contentHash": "ae366d3667127b55a6e2c03fc0e3468637e586ffb0d8153418df3d3a1f3a5940",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "MICRO-008": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"Explanation revised: HACEK now typically grows in modern blood cultures\". Tiles unchanged from the source; the explanation was made more accurate. Tropheryma whipplei is mentioned only as an optional alternate.",
+      "contentHash": "19c6778cdb42ee59a119fc457cc8f0a18fd9fa640f0ba9c5a52c65c8a0557fa5",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "MICRO-011": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Cardiac implanted device\" (overlapping \"Prosthetic heart valve\") with \"Prosthetic joint\". The new tile is supported by outside references in Notes (Patel, NEJM 2023; Boyle et al 2018), not by the cited Bootcamp page (p. 26). Confirm the new tile and add the reference to Source, or record that this is accepted (same question as the other source-replacement holds).",
+      "evidence": "Notes: \"Tile 4 Cardiac implanted device replaced with Prosthetic joint: original was non-distinct from Tile 1 ...\"",
+      "contentHash": "3c10c3fa6a7f490b58c5971b851473151e4123fb77b7c47ae78291e0807c1786",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "MICRO-020": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"Explanation corrected: cryptococcal antigen detects capsular POLYSACCHARIDE, not a protein (original source error) ... All four tiles valid.\" Tiles are as in the source; only an explanation error was corrected.",
+      "contentHash": "df113694ea71cb1a54f9c47e5380b506b559f9f52d3a84757f750de87587ab53",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "MICRO-040": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"Taxonomy/segment counts corrected in explanation; Bunyavirus groups updated to order Bunyavirales.\" Tile 3 names the same virus group under current taxonomy; nothing medical left unresolved. The note about mixed abstraction (families vs rotavirus) is a tile-fairness remark for board review.",
+      "contentHash": "475b18bc157a6aea2fda6a3e9831212e57f9b2b0e71d0a6988228daf415c1503",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "MICRO-064": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Valganciclovir\" (a prodrug of ganciclovir, so not a distinct tile) with \"Maribavir\". The new tile is supported by outside references in Notes (FDA Livtencity label 2025; Imlay & Kaul 2021), not by the cited Bootcamp pages (pp. 245, 308). Confirm the new tile and add the reference to Source, or record that this is accepted (same question as the other source-replacement holds).",
+      "evidence": "Notes: \"Tile 2 Valganciclovir replaced with Maribavir: valganciclovir is the valyl-ester prodrug of ganciclovir ...\"",
+      "contentHash": "e69325095fa90b91481c2a3493d30e865076052e6fbc147ca08462c4fdc10a98",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "MSK-031": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Developmental hip dysplasia\" with \"Transient synovitis of the hip\". The new tile is supported by outside references in Notes (de Borja et al 2022; AAP DDH report), not by the cited Bootcamp pages (pp. 157, 185-187). The review also notes that hip dislocation fits only the general referred-pain principle and is \"less distinctive\". Confirm the new tile and add the reference to Source, or record that this is accepted (same question as the other source-replacement holds).",
+      "evidence": "Notes: \"REVISED: original tile Developmental hip dysplasia replaced with Transient synovitis of the hip ...\"",
+      "contentHash": "35f93d85617c1a3549b26657363a82a417b291d1ec04ca12a2d9b440e4b88d54",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "NEPH-022": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Asterixis\" (a sign of encephalopathy, so overlapping that tile) with \"Peripheral neuropathy\". The new tile is supported by outside references in Notes (Vanholder et al 2016; Rehman et al 2017), not by the cited Bootcamp pages (pp. 54, 87, 96). Confirm the new tile and add the reference to Source, or record that this is accepted (same question as the other source-replacement holds).",
+      "evidence": "Notes: \"REVISED: replaced Asterixis with Peripheral neuropathy ...\"",
+      "contentHash": "d650931e31ff38841d772cda14ac54487a578143f8b54f91b994321a6a1bdb14",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "NEPH-029": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Multiple sclerosis\" with \"Botulism\" and refined the title. The new tile is supported by outside references in Notes (Wijdicks, Ann Neurol 2017; Mehta 2006), not by the cited Bootcamp pages (pp. 44, 46). Confirm the new tile and add the reference to Source, or record that this is accepted (same question as the other source-replacement holds).",
+      "evidence": "Notes: \"REVISED: replaced Multiple sclerosis with Botulism, and refined the title ...\"",
+      "contentHash": "67e0bf39de867e5a7680830130012b8205cb146ed2a807715cb8fd3af34ce303",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "NEU-001": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"Title corrected: Encapsulated or specialized was inaccurate because Merkel discs are UNENCAPSULATED ...\" Tiles are as in the source (p. 15); only the title was made accurate. Nothing left unresolved.",
+      "contentHash": "b274e6a8d67a264175041bb8fb8d458d40d7c7e1d7c824b958b1002ec506ac79",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "REPRO-007": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"Explanation revised to add magnitude/context qualifier.\" Tiles unchanged from the source (p. 18); only qualifiers were added. Board cautions (trophoblastic disease, quad-screen groups) are placement notes.",
+      "contentHash": "95b4814398bd84f4d5ed6074934033f9da6399ca52959a931e2c0149accc6627",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "REPRO-013": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"Explanation revised to add effect sizes and the qualifier that fibroid risk is weaker ... All four remain defensible abruption risk factors.\" Tiles unchanged; nothing unresolved.",
+      "contentHash": "3fb8edf6815244ee1ae962e5f74db876d1aae8076a5c457c4f5ac537db2d0e40",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "REPRO-015": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"Retitled from Risk factors for endometrial hyperplasia to the shared mechanism ...\" Tiles unchanged from the source (p. 39); the retitle removes a competing category. The difficulty change (Easy to Medium) is a calibration note, not a medical issue.",
+      "contentHash": "800729394c00079ac9ac0ea3e3564c107fe63c6763abc6fbf0b17e597f745687",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "REPRO-023": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"Revised to anchor to US MEC 2024 ...\" The four conditions are the same; the title and explanation were tied to the current guideline with qualifiers stated. Nothing unresolved.",
+      "contentHash": "e0b45d8885e6a56f971c6b414c9646ada0b0f0ff0f0a102fc8492b8f3609b4e7",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "REPRO-025": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"Revised to add age/exposure stratification and context for Pseudomonas ...\" Tiles unchanged from the source (p. 60); explanation qualified. Board caution (epididymo-orchitis group) is a placement note.",
+      "contentHash": "ba710040a3e8871e3c2d5379cbe1b12d376eacc96521fb27959bea1bc3ea142c",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "PULM-015": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Lower-lobe emphysema\" (near-redundant with panacinar emphysema) with \"Decreased serum alpha-1 antitrypsin level\". Notes state the original source supports only the emphysema, globule and cirrhosis claims, not the serum-level tile, which rests on outside references (Strnad et al, NEJM 2020; ATS/ERS 2003). Confirm the new tile and add the reference to Source, or record that this is accepted (same question as the other source-replacement holds).",
+      "evidence": "Notes: \"CORRECTION: original tiles panacinar emphysema and lower-lobe emphysema ... Original source supports only the emphysema/globule/cirrhosis claims, not the serum-level tile.\"",
+      "contentHash": "9a29e5f2894c3b0ea34f6485a5614d1b0aa0c4b372b496e1e1e26c3e16b80bd1",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "PULM-017": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Notes: \"REVISED to resolve the original ambiguity-2 HOLD: title changed ... generic Pleural effusion specified as Benign asbestos pleural effusion\". The tile was made specific rather than replaced; all four are asbestos consequences in the cited source (p. 59). The pleural-overlap note is a board caution.",
+      "contentHash": "52817ce273bb215cacce77205a712691084dc6df225255111ff613b37b5384df",
+      "determinedBy": "Claude, from the row's Notes, 2026-10-08; owner may override"
+    },
+    "DV3-003": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Soft tissue gas on X-ray\" with \"Pain out of proportion to exam\". Notes say the replacement is supported by the IDSA guideline (Stevens et al, 2014) and is \"not verified in the original source\". Confirm the new tile, or record that this is accepted.",
+      "evidence": "Notes: \"Tile 4 replaced: Soft tissue gas on X-ray duplicated crepitus. Replacement supported by Stevens DL et al., IDSA skin and soft tissue infection guideline, Clin Infect Dis 2014; not verified in the original source. Board overlap: crepitus vs subcutaneous emphysema in DV3-042.\"",
+      "contentHash": "409356b332577c51b48055d553d0e4fb7ef07a4dd25b5dba21dcdb965961bbaa",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-004": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Lateral pectoral nerve\" with \"Intercostobrachial nerve\" and changed the title. Notes say the replacement is supported by an outside reference (ACS 2024) and is \"not verified in the original source\" (de Virgilio Table 6.6). Confirm the new tile, or record that this is accepted.",
+      "evidence": "Notes: \"Tile 4 changed from Lateral pectoral nerve and Motor removed from title. The intercostobrachial nerve arises from the second intercostal nerve, so brachial plexus branches no longer fits all four. Added reference: American College of Surgeons, A Practical Guide to Managing Breast Cancer for LMICs, 2\"",
+      "contentHash": "d673ab037b2b233ad69d65ae0865887f90925c8a814f1905b34a6f99796fef3e",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-005": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Tile 4 corrected from Lentigo maligna (in situ) to Lentigo maligna melanoma, the invasive form named in the same melanoma subtype discussion; outside references added. The correction keeps the source's subject.",
+      "contentHash": "89637c6ef4c7a57b9fcd3237f9a1540573079b216ee19db6cef57ea25aaa98e4",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-008": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Tile 2 narrowed from Arm muscle wasting to Intrinsic hand muscle wasting to match C8-T1 involvement, within the source's Pancoast presentation (Table 10.5); reference added.",
+      "contentHash": "2e54c08e1a179803b2cb5c654d7b2f95e6a1c0dc97197665a004ba867d63aad5",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-009": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Explanation corrected only (facilitation is brief and not universal); tiles unchanged; reference added.",
+      "contentHash": "1b11bf7e1384a9e3f6a6909d213849e95db3d3ac23bde83b13c21940fc882862",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-010": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Bone pain\" with \"Shortened QT interval\". Notes cite outside references (Walker and Shane, JAMA 2022; ATS 2020) for the change and do not say the new tile is in the cited source section. Confirm the new tile, or record that this is accepted.",
+      "evidence": "Notes: \"Tile 2 changed from Bone pain, which reflects parathyroid or malignant bone disease more than calcium itself. Difficulty raised to Medium. Added references: Walker MD, Shane E, JAMA 2022; Crouser ED et al., ATS sarcoidosis guideline 2020. Primary hyperparathyroidism remains a common cause, so a caus\"",
+      "contentHash": "fb74ac763ac7687f41af097426005a7610c6aa494da3415bc5686f1a90f1318b",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-012": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Explanation grammar corrected and clear cell histology added with a reference; tiles unchanged.",
+      "contentHash": "10ba7bce068e5cbb8afc8a099be237bf7d5880a6254d2e6aaa006b573bbd785f",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-014": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Title reframed from stasis to gallstone risk; Vagotomy narrowed to Truncal vagotomy; Somatostatin therapy changed to Octreotide therapy (a somatostatin analog). Same concepts as the source section, with references added.",
+      "contentHash": "7664684b67dd8ceab27fd8209dfb199639f7a8de3f39653439e144abad83283f",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-015": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Explanation rewritten to state evidence limits; tiles unchanged; reference added.",
+      "contentHash": "2c2ec4e2f6419d7eba6d2726df5f8b0a6e31a182abda6a9e1b8bc9bcb08c2f72",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-016": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Title and alternate name broadened (Head removed) so migratory thrombophlebitis fits; tiles unchanged; reference added.",
+      "contentHash": "6eb5cccadd9d93846aa40704c3845f3b7095803718ca5b284e3c611ed3358841",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-017": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Title joins location and operation; tiles unchanged; reference added.",
+      "contentHash": "b70115c785094801f95182bdc535fc3cb7de81ce25981f02bf155a2dff04c36c",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-021": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Explanation corrected (cobblestoning mechanism); tiles unchanged; reference added.",
+      "contentHash": "b30a9b4d430ad4eb564797c7dd440bf42d8194225b4eaf932408a1d4e1d1b480",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-027": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Explanation grammar corrected; tiles unchanged.",
+      "contentHash": "1392b92253cd130cd3b7dc039be46b1675496c46e6e0eb24b5873f5fb595abde",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-035": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Prolonged aPTT\" with \"Schistocytes on blood smear\". Notes say the replacement is supported by outside references and is \"not verified in the original source\". Confirm the new tile, or record that this is accepted.",
+      "evidence": "Notes: \"Tile 2 changed from Prolonged aPTT because severe liver disease fit the original four. Added references: Levi M, Ten Cate H, N Engl J Med 1999; Levi M et al., Br J Haematol 2009; Jones DE et al., Am Fam Physician 2024. Schistocytes are neither sensitive nor specific alone. Replacement not verified i\"",
+      "contentHash": "38be6b5e2b45180c7ed6dc268ca7e68e437d65d50c35eb8da293517571ca5fc5",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-042": {
+      "endorsedFinalRow": true,
+      "outstanding": "The review replaced the source tile \"Pneumomediastinum\" with \"Esophageal contrast extravasation\". Notes say the replacement is supported by outside references and is \"not verified in the original source\". Confirm the new tile, or record that this is accepted.",
+      "evidence": "Notes: \"Tile 4 changed from Pneumomediastinum because benign spontaneous pneumomediastinum fit the original four. Added references: Wei P, Zhu W, N Engl J Med 2025; Morgan CT et al., J Thorac Dis 2023. Retching separates it from iatrogenic perforation. Replacement not verified in the original source. Board \"",
+      "contentHash": "96b0957c9932cf7d7e4002ecff3f6b0c32eaecb3564821cb68b77feb8fa51b7f",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    },
+    "DV3-046": {
+      "endorsedFinalRow": true,
+      "outstanding": null,
+      "evidence": "Title broadened (stroke and limb emboli fit equally); Ventricular aneurysm specified as left; reference added.",
+      "contentHash": "12f8b6e956ee2c88355bca2d737a7acdfb55abe3908cb7b0da1743e00d1a3a0a",
+      "determinedBy": "Claude, from the row's Notes, 2026-12-23; owner may override"
+    }
+  }
+}

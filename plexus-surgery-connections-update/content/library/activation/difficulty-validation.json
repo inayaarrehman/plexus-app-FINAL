@@ -1,0 +1,1102 @@
+{
+ "generatedAt": "2026-12-23T22:13:22.218Z",
+ "caveat": "Automated estimates from content metadata and wording signals; not player data; not proof of medical uniqueness.",
+ "daily": {
+  "old": {
+   "boards": 89,
+   "meanScore": -6.36,
+   "groupsIsolatedByWordingPerBoard": 0.57,
+   "boardsWithAWordingGiveaway": 46,
+   "boardsWithASeriesGiveaway": 3,
+   "groupsIsolatedByTileKindPerBoard": 0.3,
+   "boardsThatSortByTileKind": 0,
+   "boardsWith2PlusInstantGroups": 52,
+   "boardsWith3PlusInstantGroups": 4,
+   "boardsWithARecognition3PlusGroup": 49,
+   "recognitionMix_instant_quick_reasoning": {
+    "2/1/1": 20,
+    "2/2/0": 21,
+    "3/1/0": 1,
+    "1/3/0": 17,
+    "2/0/2": 1,
+    "1/2/1": 14,
+    "1/1/2": 5,
+    "0/4/0": 4,
+    "0/1/3": 1,
+    "3/0/1": 1,
+    "4/0/0": 2,
+    "0/2/2": 1,
+    "0/3/1": 1
+   },
+   "estimatedMixMeets1_2_1": 26,
+   "estimatedChallengingGroupPresent": 56,
+   "crossGroupLureTilesPerBoard": 0.51,
+   "sharedAssociationHerringsPerBoard": 0.42,
+   "possibleUnintendedGroups": 0,
+   "associationRisksOnBoard": 0,
+   "automaticFlags": 35,
+   "aiReview": null
+  },
+  "new": {
+   "boards": 89,
+   "meanScore": -3.63,
+   "groupsIsolatedByWordingPerBoard": 0.43,
+   "boardsWithAWordingGiveaway": 38,
+   "boardsWithASeriesGiveaway": 1,
+   "groupsIsolatedByTileKindPerBoard": 0.2,
+   "boardsThatSortByTileKind": 0,
+   "boardsWith2PlusInstantGroups": 27,
+   "boardsWith3PlusInstantGroups": 3,
+   "boardsWithARecognition3PlusGroup": 57,
+   "recognitionMix_instant_quick_reasoning": {
+    "2/1/1": 13,
+    "2/2/0": 8,
+    "1/2/1": 25,
+    "1/1/2": 5,
+    "1/3/0": 26,
+    "0/2/2": 1,
+    "3/0/1": 3,
+    "0/4/0": 4,
+    "0/0/4": 1,
+    "0/3/1": 2,
+    "0/1/3": 1
+   },
+   "estimatedMixMeets1_2_1": 39,
+   "estimatedChallengingGroupPresent": 65,
+   "crossGroupLureTilesPerBoard": 0.53,
+   "sharedAssociationHerringsPerBoard": 0.52,
+   "possibleUnintendedGroups": 0,
+   "associationRisksOnBoard": 0,
+   "automaticFlags": 35,
+   "aiReview": {
+    "reviewed": 89,
+    "pass": 89,
+    "competition": {
+     "low": 49,
+     "some": 37,
+     "high": 3
+    }
+   }
+  }
+ },
+ "systems": {
+  "starterOld": {
+   "boards": 77,
+   "meanScore": -12.84,
+   "groupsIsolatedByWordingPerBoard": 0.57,
+   "boardsWithAWordingGiveaway": 49,
+   "boardsWithASeriesGiveaway": 4,
+   "groupsIsolatedByTileKindPerBoard": 0.58,
+   "boardsThatSortByTileKind": 0,
+   "boardsWith2PlusInstantGroups": 56,
+   "boardsWith3PlusInstantGroups": 14,
+   "boardsWithARecognition3PlusGroup": 51,
+   "recognitionMix_instant_quick_reasoning": {
+    "1/1/2": 3,
+    "3/0/1": 2,
+    "1/2/1": 12,
+    "1/3/0": 13,
+    "2/2/0": 15,
+    "2/1/1": 15,
+    "3/1/0": 9,
+    "0/3/1": 3,
+    "0/2/2": 1,
+    "2/0/2": 2,
+    "0/4/0": 1,
+    "1/0/3": 1
+   },
+   "estimatedMixMeets1_2_1": 17,
+   "estimatedChallengingGroupPresent": 49,
+   "crossGroupLureTilesPerBoard": 0.25,
+   "sharedAssociationHerringsPerBoard": 0.53,
+   "possibleUnintendedGroups": 0,
+   "associationRisksOnBoard": 0,
+   "automaticFlags": 16,
+   "aiReview": null
+  },
+  "starterNew": {
+   "boards": 77,
+   "meanScore": -11.16,
+   "groupsIsolatedByWordingPerBoard": 0.49,
+   "boardsWithAWordingGiveaway": 44,
+   "boardsWithASeriesGiveaway": 3,
+   "groupsIsolatedByTileKindPerBoard": 0.51,
+   "boardsThatSortByTileKind": 0,
+   "boardsWith2PlusInstantGroups": 36,
+   "boardsWith3PlusInstantGroups": 9,
+   "boardsWithARecognition3PlusGroup": 52,
+   "recognitionMix_instant_quick_reasoning": {
+    "1/1/2": 5,
+    "1/2/1": 20,
+    "1/3/0": 16,
+    "2/2/0": 11,
+    "2/1/1": 8,
+    "0/4/0": 4,
+    "3/1/0": 5,
+    "4/0/0": 1,
+    "0/3/1": 2,
+    "0/2/2": 1,
+    "3/0/1": 1,
+    "2/0/2": 2,
+    "1/0/3": 1
+   },
+   "estimatedMixMeets1_2_1": 22,
+   "estimatedChallengingGroupPresent": 52,
+   "crossGroupLureTilesPerBoard": 0.32,
+   "sharedAssociationHerringsPerBoard": 0.57,
+   "possibleUnintendedGroups": 0,
+   "associationRisksOnBoard": 0,
+   "automaticFlags": 16,
+   "aiReview": {
+    "reviewed": 77,
+    "pass": 77,
+    "competition": {
+     "some": 33,
+     "low": 44
+    }
+   }
+  },
+  "expansionOld": {
+   "boards": 49,
+   "meanScore": -16.58,
+   "groupsIsolatedByWordingPerBoard": 0.92,
+   "boardsWithAWordingGiveaway": 57,
+   "boardsWithASeriesGiveaway": 10,
+   "groupsIsolatedByTileKindPerBoard": 1.02,
+   "boardsThatSortByTileKind": 6,
+   "boardsWith2PlusInstantGroups": 53,
+   "boardsWith3PlusInstantGroups": 18,
+   "boardsWithARecognition3PlusGroup": 39,
+   "recognitionMix_instant_quick_reasoning": {
+    "1/2/1": 7,
+    "3/1/0": 7,
+    "1/3/0": 7,
+    "0/3/1": 3,
+    "2/2/0": 13,
+    "1/0/3": 1,
+    "1/1/2": 2,
+    "2/1/1": 4,
+    "0/2/2": 1,
+    "3/0/1": 1,
+    "4/0/0": 1,
+    "0/4/0": 2
+   },
+   "estimatedMixMeets1_2_1": 14,
+   "estimatedChallengingGroupPresent": 37,
+   "crossGroupLureTilesPerBoard": 0.27,
+   "sharedAssociationHerringsPerBoard": 0.22,
+   "possibleUnintendedGroups": 0,
+   "associationRisksOnBoard": 1,
+   "automaticFlags": 0,
+   "aiReview": null
+  },
+  "expansionNew": {
+   "boards": 49,
+   "meanScore": -14.52,
+   "groupsIsolatedByWordingPerBoard": 0.84,
+   "boardsWithAWordingGiveaway": 57,
+   "boardsWithASeriesGiveaway": 8,
+   "groupsIsolatedByTileKindPerBoard": 0.98,
+   "boardsThatSortByTileKind": 6,
+   "boardsWith2PlusInstantGroups": 35,
+   "boardsWith3PlusInstantGroups": 8,
+   "boardsWithARecognition3PlusGroup": 43,
+   "recognitionMix_instant_quick_reasoning": {
+    "0/2/2": 2,
+    "3/1/0": 2,
+    "1/2/1": 8,
+    "2/1/1": 1,
+    "0/3/1": 6,
+    "2/2/0": 11,
+    "1/0/3": 2,
+    "1/1/2": 1,
+    "1/3/0": 11,
+    "4/0/0": 2,
+    "2/0/2": 1,
+    "0/4/0": 2
+   },
+   "estimatedMixMeets1_2_1": 20,
+   "estimatedChallengingGroupPresent": 41,
+   "crossGroupLureTilesPerBoard": 0.27,
+   "sharedAssociationHerringsPerBoard": 0.24,
+   "possibleUnintendedGroups": 0,
+   "associationRisksOnBoard": 0,
+   "automaticFlags": 0,
+   "aiReview": {
+    "reviewed": 49,
+    "pass": 49,
+    "competition": {
+     "low": 35,
+     "some": 14
+    }
+   }
+  },
+  "perSubject": {
+   "Cardiology": {
+    "boardsOld": 12,
+    "boardsNew": 12,
+    "wordingGiveawayOld": 58,
+    "wordingGiveawayNew": 42,
+    "kindIsolatedOld": 0.83,
+    "kindIsolatedNew": 0.67,
+    "instant2plusOld": 67,
+    "instant2plusNew": 17,
+    "aiReviewPassNew": "12/12"
+   },
+   "Pulmonary": {
+    "boardsOld": 4,
+    "boardsNew": 4,
+    "wordingGiveawayOld": 50,
+    "wordingGiveawayNew": 25,
+    "kindIsolatedOld": 0.75,
+    "kindIsolatedNew": 0.75,
+    "instant2plusOld": 75,
+    "instant2plusNew": 25,
+    "aiReviewPassNew": "4/4"
+   },
+   "Renal": {
+    "boardsOld": 5,
+    "boardsNew": 5,
+    "wordingGiveawayOld": 20,
+    "wordingGiveawayNew": 20,
+    "kindIsolatedOld": 0.6,
+    "kindIsolatedNew": 0.6,
+    "instant2plusOld": 80,
+    "instant2plusNew": 60,
+    "aiReviewPassNew": "5/5"
+   },
+   "Neurology": {
+    "boardsOld": 12,
+    "boardsNew": 12,
+    "wordingGiveawayOld": 33,
+    "wordingGiveawayNew": 33,
+    "kindIsolatedOld": 0.75,
+    "kindIsolatedNew": 0.42,
+    "instant2plusOld": 58,
+    "instant2plusNew": 50,
+    "aiReviewPassNew": "12/12"
+   },
+   "GI": {
+    "boardsOld": 11,
+    "boardsNew": 11,
+    "wordingGiveawayOld": 45,
+    "wordingGiveawayNew": 45,
+    "kindIsolatedOld": 0.91,
+    "kindIsolatedNew": 0.82,
+    "instant2plusOld": 45,
+    "instant2plusNew": 18,
+    "aiReviewPassNew": "11/11"
+   },
+   "Endocrine": {
+    "boardsOld": 9,
+    "boardsNew": 9,
+    "wordingGiveawayOld": 44,
+    "wordingGiveawayNew": 44,
+    "kindIsolatedOld": 1,
+    "kindIsolatedNew": 1,
+    "instant2plusOld": 33,
+    "instant2plusNew": 22,
+    "aiReviewPassNew": "9/9"
+   },
+   "Heme/Onc": {
+    "boardsOld": 12,
+    "boardsNew": 12,
+    "wordingGiveawayOld": 50,
+    "wordingGiveawayNew": 50,
+    "kindIsolatedOld": 0.92,
+    "kindIsolatedNew": 1,
+    "instant2plusOld": 50,
+    "instant2plusNew": 25,
+    "aiReviewPassNew": "12/12"
+   },
+   "MSK": {
+    "boardsOld": 5,
+    "boardsNew": 5,
+    "wordingGiveawayOld": 80,
+    "wordingGiveawayNew": 60,
+    "kindIsolatedOld": 1,
+    "kindIsolatedNew": 1,
+    "instant2plusOld": 60,
+    "instant2plusNew": 60,
+    "aiReviewPassNew": "5/5"
+   },
+   "Reproductive": {
+    "boardsOld": 5,
+    "boardsNew": 5,
+    "wordingGiveawayOld": 20,
+    "wordingGiveawayNew": 20,
+    "kindIsolatedOld": 0.2,
+    "kindIsolatedNew": 0,
+    "instant2plusOld": 20,
+    "instant2plusNew": 20,
+    "aiReviewPassNew": "5/5"
+   },
+   "Psychiatry": {
+    "boardsOld": 5,
+    "boardsNew": 5,
+    "wordingGiveawayOld": 60,
+    "wordingGiveawayNew": 60,
+    "kindIsolatedOld": 0.4,
+    "kindIsolatedNew": 0.2,
+    "instant2plusOld": 80,
+    "instant2plusNew": 60,
+    "aiReviewPassNew": "5/5"
+   },
+   "Microbiology": {
+    "boardsOld": 14,
+    "boardsNew": 14,
+    "wordingGiveawayOld": 86,
+    "wordingGiveawayNew": 86,
+    "kindIsolatedOld": 0.79,
+    "kindIsolatedNew": 0.79,
+    "instant2plusOld": 71,
+    "instant2plusNew": 50,
+    "aiReviewPassNew": "14/14"
+   },
+   "Immunology": {
+    "boardsOld": 8,
+    "boardsNew": 8,
+    "wordingGiveawayOld": 25,
+    "wordingGiveawayNew": 25,
+    "kindIsolatedOld": 0.38,
+    "kindIsolatedNew": 0.38,
+    "instant2plusOld": 50,
+    "instant2plusNew": 50,
+    "aiReviewPassNew": "8/8"
+   },
+   "Dermatology": {
+    "boardsOld": 7,
+    "boardsNew": 7,
+    "wordingGiveawayOld": 57,
+    "wordingGiveawayNew": 57,
+    "kindIsolatedOld": 1.14,
+    "kindIsolatedNew": 1.14,
+    "instant2plusOld": 71,
+    "instant2plusNew": 71,
+    "aiReviewPassNew": "7/7"
+   },
+   "Pharmacology": {
+    "boardsOld": 3,
+    "boardsNew": 3,
+    "wordingGiveawayOld": 100,
+    "wordingGiveawayNew": 100,
+    "kindIsolatedOld": 0.33,
+    "kindIsolatedNew": 0.33,
+    "instant2plusOld": 33,
+    "instant2plusNew": 0,
+    "aiReviewPassNew": "3/3"
+   },
+   "Biochemistry/Genetics": {
+    "boardsOld": 9,
+    "boardsNew": 9,
+    "wordingGiveawayOld": 67,
+    "wordingGiveawayNew": 67,
+    "kindIsolatedOld": 0.89,
+    "kindIsolatedNew": 0.89,
+    "instant2plusOld": 22,
+    "instant2plusNew": 11,
+    "aiReviewPassNew": "9/9"
+   },
+   "Genetics": {
+    "boardsOld": 5,
+    "boardsNew": 5,
+    "wordingGiveawayOld": 40,
+    "wordingGiveawayNew": 40,
+    "kindIsolatedOld": 0.2,
+    "kindIsolatedNew": 0.2,
+    "instant2plusOld": 60,
+    "instant2plusNew": 40,
+    "aiReviewPassNew": "5/5"
+   }
+  }
+ },
+ "timed": {
+  "old": {
+   "miniConnections": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": 0.77,
+    "meanCharactersOnScreen": 149.31,
+    "distinctRoundsPct": 73,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 109,
+     "1": 119,
+     "2": 72
+    }
+   },
+   "impostor": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": 0.6,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 91.56,
+    "distinctRoundsPct": 69,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 57,
+     "1": 157,
+     "2": 86
+    }
+   },
+   "rapidAssociation": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": 0.57,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 175.67,
+    "distinctRoundsPct": 75,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 87,
+     "1": 154,
+     "2": 59
+    }
+   },
+   "completeConnection": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": 0.58,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 133.12,
+    "distinctRoundsPct": 94,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 43,
+     "1": 159,
+     "2": 98
+    }
+   },
+   "commonLink": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 2,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": 0.81,
+    "meanCharactersOnScreen": 196.28,
+    "distinctRoundsPct": 81,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 101,
+     "1": 126,
+     "2": 73
+    }
+   },
+   "matchTheLink": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 204.17,
+    "distinctRoundsPct": 100,
+    "explainedPct": 100,
+    "tierMix": {
+     "n/a": 300
+    }
+   },
+   "doubleAgent": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 155.56,
+    "distinctRoundsPct": 35,
+    "explainedPct": 100,
+    "tierMix": {
+     "n/a": 300
+    }
+   },
+   "linkTwo": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": 0.59,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 140.81,
+    "distinctRoundsPct": 90,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 78,
+     "1": 143,
+     "2": 79
+    }
+   },
+   "sameOrDifferent": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": 0.67,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 70.27,
+    "distinctRoundsPct": 87,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 121,
+     "1": 117,
+     "2": 62
+    }
+   },
+   "completeTheChain": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 85.33,
+    "distinctRoundsPct": 13,
+    "explainedPct": 100,
+    "tierMix": {
+     "n/a": 300
+    }
+   },
+   "split": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 160.84,
+    "distinctRoundsPct": 20,
+    "explainedPct": 100,
+    "tierMix": {
+     "n/a": 300
+    }
+   },
+   "chain": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 60,
+    "distinctRoundsPct": 12,
+    "explainedPct": 100,
+    "tierMix": {
+     "n/a": 300
+    }
+   }
+  },
+  "new": {
+   "miniConnections": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": 0.77,
+    "meanCharactersOnScreen": 149.31,
+    "distinctRoundsPct": 73,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 109,
+     "1": 119,
+     "2": 72
+    }
+   },
+   "impostor": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": 0.6,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 91.56,
+    "distinctRoundsPct": 69,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 57,
+     "1": 157,
+     "2": 86
+    }
+   },
+   "rapidAssociation": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": 0.57,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 175.67,
+    "distinctRoundsPct": 75,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 87,
+     "1": 154,
+     "2": 59
+    }
+   },
+   "completeConnection": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": 0.58,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 133.12,
+    "distinctRoundsPct": 94,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 43,
+     "1": 159,
+     "2": 98
+    }
+   },
+   "commonLink": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 2,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": 0.81,
+    "meanCharactersOnScreen": 196.28,
+    "distinctRoundsPct": 81,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 101,
+     "1": 126,
+     "2": 73
+    }
+   },
+   "matchTheLink": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 204.17,
+    "distinctRoundsPct": 100,
+    "explainedPct": 100,
+    "tierMix": {
+     "n/a": 300
+    }
+   },
+   "doubleAgent": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 155.56,
+    "distinctRoundsPct": 35,
+    "explainedPct": 100,
+    "tierMix": {
+     "n/a": 300
+    }
+   },
+   "linkTwo": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": 0.59,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 140.81,
+    "distinctRoundsPct": 90,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 78,
+     "1": 143,
+     "2": 79
+    }
+   },
+   "sameOrDifferent": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": 0.67,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 70.27,
+    "distinctRoundsPct": 87,
+    "explainedPct": 100,
+    "tierMix": {
+     "0": 121,
+     "1": 117,
+     "2": 62
+    }
+   },
+   "completeTheChain": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 85.33,
+    "distinctRoundsPct": 13,
+    "explainedPct": 100,
+    "tierMix": {
+     "n/a": 300
+    }
+   },
+   "split": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 160.84,
+    "distinctRoundsPct": 20,
+    "explainedPct": 100,
+    "tierMix": {
+     "n/a": 300
+    }
+   },
+   "chain": {
+    "rounds": 300,
+    "couldNotBuild": 0,
+    "wordingShortcutPct": 0,
+    "lookAlikeWrongAnswers": null,
+    "kindOrSubjectMatch": null,
+    "meanCharactersOnScreen": 60,
+    "distinctRoundsPct": 12,
+    "explainedPct": 100,
+    "tierMix": {
+     "n/a": 300
+    }
+   }
+  },
+  "newTargets": {
+   "rapidAssociation": [
+    0.3,
+    0.5,
+    0.2
+   ],
+   "impostor": [
+    0.2,
+    0.5,
+    0.3
+   ],
+   "completeConnection": [
+    0.2,
+    0.5,
+    0.3
+   ],
+   "commonLink": [
+    0.3,
+    0.45,
+    0.25
+   ],
+   "miniConnections": [
+    0.4,
+    0.45,
+    0.15
+   ],
+   "linkTwo": [
+    0.25,
+    0.5,
+    0.25
+   ],
+   "sameOrDifferent": [
+    0.35,
+    0.45,
+    0.2
+   ],
+   "matchTheLink": [
+    0.4,
+    0.45,
+    0.15
+   ],
+   "doubleAgent": [
+    0.3,
+    0.5,
+    0.2
+   ]
+  },
+  "crossSessionOld": {
+   "categoriesServed": 41,
+   "seenInTheLastFewSessionsPct": 5
+  },
+  "crossSessionNew": {
+   "categoriesServed": 41,
+   "seenInTheLastFewSessionsPct": 2
+  }
+ },
+ "race": {
+  "old": {
+   "races": 200,
+   "identicalForBothPlayersPct": 100,
+   "raceLengths": {
+    "10": 200
+   },
+   "relationshipRepeatsWithinARace": 0,
+   "wordingShortcutPct": 0,
+   "tierByRound": [
+    {
+     "0": 171,
+     "n/a": 29
+    },
+    {
+     "0": 155,
+     "n/a": 45
+    },
+    {
+     "1": 133,
+     "n/a": 67
+    },
+    {
+     "1": 132,
+     "n/a": 68
+    },
+    {
+     "2": 138,
+     "n/a": 62
+    },
+    {
+     "1": 162,
+     "n/a": 38
+    },
+    {
+     "1": 145,
+     "n/a": 55
+    },
+    {
+     "2": 155,
+     "n/a": 45
+    },
+    {
+     "1": 162,
+     "n/a": 38
+    },
+    {
+     "1": 170,
+     "n/a": 30
+    }
+   ],
+   "curve": null
+  },
+  "new": {
+   "races": 200,
+   "identicalForBothPlayersPct": 100,
+   "raceLengths": {
+    "10": 200
+   },
+   "relationshipRepeatsWithinARace": 0,
+   "wordingShortcutPct": 0,
+   "tierByRound": [
+    {
+     "0": 171,
+     "n/a": 29
+    },
+    {
+     "0": 155,
+     "n/a": 45
+    },
+    {
+     "1": 133,
+     "n/a": 67
+    },
+    {
+     "1": 132,
+     "n/a": 68
+    },
+    {
+     "2": 138,
+     "n/a": 62
+    },
+    {
+     "1": 162,
+     "n/a": 38
+    },
+    {
+     "1": 145,
+     "n/a": 55
+    },
+    {
+     "2": 155,
+     "n/a": 45
+    },
+    {
+     "1": 162,
+     "n/a": 38
+    },
+    {
+     "1": 170,
+     "n/a": 30
+    }
+   ],
+   "curve": [
+    0,
+    0,
+    1,
+    1,
+    2,
+    1,
+    1,
+    2,
+    1,
+    1
+   ],
+   "curveAdherencePct": 76
+  }
+ },
+ "content": {
+  "revisions": {
+   "proposed": 231,
+   "outcome": {
+    "failed-independent-check": 13,
+    "applied": 191,
+    "rejected-at-finalize": 27
+   },
+   "appliedByKind": {
+    "not applied": 40,
+    "new:wording": 28,
+    "new:membership": 118,
+    "new:title": 14,
+    "timed:membership": 22,
+    "timed:wording": 4,
+    "timed:title": 5
+   },
+   "cosmeticButCorrect": 25
+  },
+  "copyEdits": 45,
+  "activeConnections": 673,
+  "revisedActive": 160,
+  "retainedUnchanged": 469,
+  "recognitionBefore": {
+   "1": 263,
+   "2": 309,
+   "3": 101
+  },
+  "recognitionAfter": {
+   "1": 216,
+   "2": 344,
+   "3": 113
+  }
+ },
+ "capacity": {
+  "activeConnections": 673,
+  "servedConnections": 664,
+  "servedBefore": 664,
+  "dailyBoards": {
+   "before": 89,
+   "after": 89,
+   "runwayEnds": "2027-01-13"
+  },
+  "starterBoards": {
+   "before": 77,
+   "after": 77,
+   "perSubject": {
+    "Cardiology": 5,
+    "Pulmonary": 4,
+    "Renal": 5,
+    "Neurology": 5,
+    "GI": 5,
+    "Endocrine": 5,
+    "Heme/Onc": 5,
+    "MSK": 5,
+    "Reproductive": 5,
+    "Psychiatry": 5,
+    "Microbiology": 5,
+    "Immunology": 5,
+    "Dermatology": 5,
+    "Pharmacology": 3,
+    "Biochemistry/Genetics": 5,
+    "Genetics": 5
+   }
+  },
+  "expansionBoards": {
+   "before": 49,
+   "after": 49,
+   "waitingInQueues": 136
+  },
+  "dailyLeftover": 3,
+  "timedCategories": {
+   "before": 155,
+   "after": 155,
+   "withFourOrMoreNearMisses": 140
+  },
+  "boardsRejectedByReviewAndRebuilt": 59
+ },
+ "checks": [
+  {
+   "name": "every live Daily and Systems board passed the board fairness review",
+   "pass": true,
+   "detail": "215 boards; 0 without a pass"
+  },
+  {
+   "name": "no live board has an association fairness risk",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "no live board fails the structural checks (shared tiles, same relationship, reviewer instructions)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "no connection repeats across the Daily schedule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "16 distinct tiles on every board",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Systems expansion never shows an unreleased Daily connection or reuses one",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "every served connection has a fuller explanation and a note for each tile",
+   "pass": true,
+   "detail": "664/664"
+  },
+  {
+   "name": "no served connection is labeled human verified",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "every revised connection carries the AI revision-check label",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "no source references are shipped in the app",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "no em or en dashes in served text",
+   "pass": false,
+   "detail": ""
+  },
+  {
+   "name": "no \"the source\" wording in served titles or explanations",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Race: both players get the identical rounds for every sampled code",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "Race: no relationship repeats inside a race",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "timed play shares no group (3+ tiles) with an active Daily or Systems connection",
+   "pass": true,
+   "detail": "0 overlaps"
+  },
+  {
+   "name": "every Daily date and every Systems board builds a valid puzzle",
+   "pass": true,
+   "detail": "0 invalid"
+  },
+  {
+   "name": "content epoch: old puzzle progress cleared once, saved connections kept",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "name": "content epoch: a cloud save from before the rebuild is not merged back",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
