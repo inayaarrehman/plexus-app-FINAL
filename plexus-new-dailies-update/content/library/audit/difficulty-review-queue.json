@@ -1,0 +1,26 @@
+{
+ "about": "Connections whose difficulty ratings did not settle. Decide in difficulty-overrides.json.",
+ "generated": "by scripts/library/activate.mjs",
+ "entries": [
+  {
+   "id": "FA25-218",
+   "title": "First pharyngeal arch muscles supplied by V3",
+   "subject": "Reproductive",
+   "tiles": [
+    "Mylohyoid",
+    "Anterior belly of digastric",
+    "Tensor tympani",
+    "Tensor veli palatini"
+   ],
+   "score": 1.5,
+   "computed": "easy",
+   "second": "hard",
+   "third": "hard",
+   "shippedAs": "hard",
+   "oldRule": "medium",
+   "secondReason": "Less familiar small muscles whose shared arch and nerve must be told from other arch muscles.",
+   "thirdReason": "Less commonly recalled small muscles from different regions must be linked by embryologic arch and nerve.",
+   "near": false
+  }
+ ]
+}
