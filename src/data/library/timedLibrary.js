@@ -46,6 +46,34 @@ export const TIMED_EXCLUSIONS = {
   "kind": "confirmed",
   "newId": "PULM-001"
  },
+ "bank-migrated-sys-mixed-0002-L1": {
+  "kind": "confirmed",
+  "newId": "DV3-018"
+ },
+ "bank-ext-068": {
+  "kind": "confirmed",
+  "newId": "FA25-050"
+ },
+ "bank-ext-083": {
+  "kind": "confirmed",
+  "newId": "FA25-063"
+ },
+ "bank-ext-003": {
+  "kind": "confirmed",
+  "newId": "FA25-143"
+ },
+ "bank-migrated-sys-renal-0001-L1": {
+  "kind": "confirmed",
+  "newId": "FA25-205"
+ },
+ "bank-migrated-sys-renal-0002-L2": {
+  "kind": "confirmed",
+  "newId": "FA25-207"
+ },
+ "bank-ext-029": {
+  "kind": "confirmed",
+  "newId": "FA25-194"
+ },
  "bank-ext-086": {
   "kind": "temporary",
   "newId": "PLX-BCH-079"
